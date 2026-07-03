@@ -1,4 +1,4 @@
-# 💧 Drop IA
+# 💧  IA
 
 Projeto acadêmico em grupo (UNIP) sobre o custo ambiental invisível da Inteligência Artificial.
 
